@@ -16,7 +16,7 @@ Pequenos comerciantes da Feira da Prata e do centro de Santa Inês frequentement
 O **Resenhex Feirex** é um sistema desenvolvido em **Java** e dados em **SQL (Padrão DAO)** para gerenciar o cadastro de produtos, registrar entradas e saídas diárias e alertar quando um item atingir o estoque mínimo.
 
 
-## Atualizações importações!
+## Atualizações importantes!
 foi constatado um erro de estruturação do código ao longo do projeto, os commits foram de certa maneira, 
 comprometidos até certo ponto, pedimos que considere mesmo assim, pedimos desculpa pela discrepância do mesmo, agradecemos pela atenção!
 
