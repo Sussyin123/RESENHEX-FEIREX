@@ -20,6 +20,10 @@ O **Resenhex Feirex** é um sistema desenvolvido em **Java** e dados em **SQL (P
 * `/database/` - Scripts SQL do banco de dados
 * `/src/` - Código-fonte em Java (POO + DAO)
 
+## Atualizações importações!
+foi constatado um erro de estruturação do código ao longo do projeto, os commits foram de certa maneira, 
+comprometidos até certo ponto, pedimos que considere mesmo assim, pedimos desculpa pela discrepância do mesmo, agradecemos pela atenção!
+
 ## ⚡ Como Executar o Código (Java CLI)
 1. Certifique-se de ter o **JDK (Java Development Kit)** instalado.
 2. Abra o terminal na pasta `/src/` do projeto.
