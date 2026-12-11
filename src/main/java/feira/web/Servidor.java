@@ -140,7 +140,6 @@ public class Servidor {
         }
     }
 
-    // ------------------------------------------------------------- Utilidades
 
     private static String lerCorpo(HttpExchange ex) throws IOException {
         return new String(ex.getRequestBody().readAllBytes(), StandardCharsets.UTF_8);
