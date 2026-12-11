@@ -45,7 +45,6 @@ public class Servidor {
     private static void api(HttpExchange ex) throws IOException {
         try {
             String metodo = ex.getRequestMethod();
-            // /api/produtos[/{id}[/{acao}]]  ->  ["", "api", "produtos", id, acao]
             String[] partes = ex.getRequestURI().getPath().split("/");
 
             if (partes.length == 3) {
