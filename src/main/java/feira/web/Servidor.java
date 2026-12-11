@@ -208,7 +208,7 @@ public class Servidor {
                     sb.append((char) Integer.parseInt(s.substring(i + 1, i + 5), 16));
                     i += 4;
                 }
-                default -> sb.append(n); // \" \\ \/
+                default -> sb.append(n);
             }
         }
         return sb.toString();
