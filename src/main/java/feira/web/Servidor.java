@@ -114,7 +114,6 @@ public class Servidor {
         responder(ex, 200, produtoJson(p));
     }
 
-    // ---------------------------------------------------- Arquivos estáticos
 
     private static void estatico(HttpExchange ex) throws IOException {
         String caminho = ex.getRequestURI().getPath();
