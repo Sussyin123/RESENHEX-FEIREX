@@ -41,7 +41,6 @@ public class Servidor {
         System.out.println("Pressione Ctrl+C para parar.");
     }
 
-    // ---------------------------------------------------------------- API
 
     private static void api(HttpExchange ex) throws IOException {
         try {
