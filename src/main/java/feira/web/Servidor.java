@@ -214,7 +214,6 @@ public class Servidor {
         return sb.toString();
     }
 
-    // Leitura simples de JSON plano ({"campo": valor, ...}), sem bibliotecas externas
     private static String texto(String json, String campo) {
         Matcher m = Pattern.compile("\"" + campo + "\"\\s*:\\s*\"((?:[^\"\\\\]|\\\\.)*)\"").matcher(json);
         if (!m.find()) throw new IllegalArgumentException("Campo obrigatório: " + campo);
