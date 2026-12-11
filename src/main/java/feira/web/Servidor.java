@@ -25,7 +25,8 @@ public class Servidor {
     private static final Map<String, String> ARQUIVOS = Map.of(
             "index.html", "text/html; charset=utf-8",
             "style.css", "text/css; charset=utf-8",
-            "app.js", "application/javascript; charset=utf-8");
+            "app.js", "application/javascript; charset=utf-8",
+            "logo.png", "image/png");
 
     public static void main(String[] args) throws IOException {
         int porta = args.length > 0 ? Integer.parseInt(args[0]) : 8080;
