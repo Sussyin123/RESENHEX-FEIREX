@@ -52,7 +52,7 @@ function desenhar() {
     topo.className = 'linha';
     const nome = document.createElement('span');
     nome.className = 'nome';
-    nome.textContent = `[${p.id}] ${p.nome}`; // textContent evita injeção de HTML
+    nome.textContent = `[${p.id}] ${p.nome}`;
     topo.append(nome);
     if (p.estoqueBaixo) {
       const tag = document.createElement('span');
