@@ -77,3 +77,51 @@ A classe `ConexaoSQLite.java` utiliza o driver JDBC para estabelecer conexão co
 A URL de conexão utilizada é `jdbc:sqlite:resenhex_feirex.db`.
 
 A tabela `pessoas` é criada automaticamente caso ainda não exista.
+
+# Diagrama de Classes
+
+```mermaid
+classDiagram
+    class Produto {
+        -int id
+        -String nome
+        -double preco
+        -int quantidade
+        -int estoqueMinimo
+        +vender(int qtd)
+        +adicionarEstoque(int qtd)
+        +isEstoqueBaixo() boolean
+    }
+
+    class ProdutoDAO {
+        <<interface>>
+        +inserir(Produto)
+        +atualizar(Produto)
+        +remover(int id)
+        +buscarPorId(int id) Produto
+        +listarTodos() List~Produto~
+    }
+
+    class ProdutoDAOImpl {
+        +inserir(Produto)
+        +atualizar(Produto)
+        +remover(int id)
+        +buscarPorId(int id) Produto
+        +listarTodos() List~Produto~
+    }
+
+    class Conexao {
+        +getConexao() Connection
+        +criarTabela()
+    }
+
+    class Main {
+        +main(String[] args)
+    }
+
+    ProdutoDAO <|.. ProdutoDAOImpl
+    ProdutoDAOImpl ..> Produto
+    ProdutoDAOImpl ..> Conexao
+    Main --> ProdutoDAO
+    Main ..> Produto
+```
