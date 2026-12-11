@@ -18,9 +18,10 @@ header {
   min-height: 95px;
 }
 .logo-header {
-  max-width: 100%;
-  width: auto;
-  max-height: 85px;
+  width: 100%;
+  max-width: 780px;
+  max-height: 280px;
+  height: auto;
   object-fit: contain;
   display: block;
 }
