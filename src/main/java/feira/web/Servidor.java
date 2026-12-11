@@ -22,7 +22,6 @@ public class Servidor {
 
     private static final ProdutoDAO dao = new ProdutoDAOImpl();
 
-    // Só estes arquivos são servidos (evita acessar outras pastas do computador)
     private static final Map<String, String> ARQUIVOS = Map.of(
             "index.html", "text/html; charset=utf-8",
             "style.css", "text/css; charset=utf-8",
