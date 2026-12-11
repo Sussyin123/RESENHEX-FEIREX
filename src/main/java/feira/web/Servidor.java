@@ -69,7 +69,7 @@ public class Servidor {
                 responder(ex, 404, erro("Rota não encontrada."));
             }
 
-        } catch (IllegalArgumentException e) { // inclui NumberFormatException
+        } catch (IllegalArgumentException e) { 
             responder(ex, 400, erro(e.getMessage()));
         } catch (Exception e) {
             responder(ex, 500, erro("Erro interno: " + e.getMessage()));
