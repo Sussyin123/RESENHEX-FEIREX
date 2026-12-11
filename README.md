@@ -3,7 +3,6 @@
 </p>
 
 
-**Equipe:** Pitica Tech  🤖
 # Resenhex Feirex !!! ヾ(⌐■_■)ノ♪
 
 **Equipe:** Pitica Tech  🤖
