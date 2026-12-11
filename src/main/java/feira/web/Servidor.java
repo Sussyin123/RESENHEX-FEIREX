@@ -17,11 +17,7 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/**
- * Interface web do Resenhex Feirex.
- * Usa o mesmo ProdutoDAO e o mesmo banco (feira.db) da versão de terminal.
- * Não precisa de nenhuma dependência extra: usa o servidor HTTP que já vem no JDK.
- */
+
 public class Servidor {
 
     private static final ProdutoDAO dao = new ProdutoDAOImpl();
