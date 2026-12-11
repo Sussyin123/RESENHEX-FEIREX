@@ -1,4 +1,9 @@
+<p align="center">
+  <img src="src/main/resources/public/logo.png" alt="Resenhex Feirex - Pitica Tech" width="520">
+</p>
 
+
+**Equipe:** Pitica Tech  🤖
 # Resenhex Feirex !!! ヾ(⌐■_■)ノ♪
 
 **Equipe:** Pitica Tech  🤖
