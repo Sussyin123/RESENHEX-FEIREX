@@ -32,7 +32,6 @@ public class Servidor {
 
         Conexao.criarTabela();
 
-        // "127.0.0.1" = só acessível neste computador
         HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", porta), 0);
         server.createContext("/api/produtos", Servidor::api);
         server.createContext("/", Servidor::estatico);
