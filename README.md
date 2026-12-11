@@ -44,6 +44,8 @@ mvn compile exec:java -Dexec.mainClass="feira.web.Servidor"
 
 Abra `http://localhost:8080` no navegador. Usa o mesmo banco `feira.db` da versão de terminal.
 
+caso não apareça: aperte crtl + c e digite no terminal `mvn compile && java -cp "target/classes:$(mvn dependency:build-classpath -Dmdep.outputFile=/dev/stdout -q)" feira.web.Servidor` , ele irá apresentar o endereço local do html diretamente
+
 ### 2. Versão de Terminal (Java CLI)
 
 Caso queira executar o menu interativo diretamente pelo terminal, rode na raiz do projeto:
